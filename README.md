@@ -1,7 +1,12 @@
 # The World Today — 29 November 2026
 
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/Ruiii-newbie/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/Ruiii-newbie/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
 An entry for the make.fun competition `news-image-20261129`: sum up
-29 November's world news in one image.
+29 November's world news in one image. See the bounty page:
+https://make.fun/bounty/news-image-20261129
 
 `main.py` (Python 3.13, standard library only) paints a newspaper front
 page, 1024 by 1024 PNG, and writes it to `/output/entry.png` (or
